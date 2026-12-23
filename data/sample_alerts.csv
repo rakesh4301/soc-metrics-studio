@@ -1,0 +1,17 @@
+alert_id,created_at,acknowledged_at,contained_at,team,severity,status,disposition,category
+A-1001,2026-11-02T08:10:00Z,2026-11-02T08:22:00Z,2026-11-02T10:10:00Z,Blue,High,resolved,true_positive,malware
+A-1002,2026-11-03T09:00:00Z,2026-11-03T09:45:00Z,2026-11-03T12:00:00Z,Blue,Medium,resolved,false_positive,endpoint
+A-1003,2026-11-04T11:30:00Z,2026-11-04T11:42:00Z,,Red,Critical,investigating,unknown,identity
+A-1004,2026-11-06T13:00:00Z,2026-11-06T13:10:00Z,2026-11-06T15:30:00Z,Red,High,resolved,true_positive,phishing_report
+A-1005,2026-11-09T07:20:00Z,2026-11-09T07:35:00Z,2026-11-09T08:20:00Z,Blue,Low,resolved,false_positive,endpoint
+A-1006,2026-11-10T16:10:00Z,,,Red,Critical,open,unknown,identity
+A-1007,2026-11-11T10:00:00Z,2026-11-11T10:05:00Z,2026-11-11T10:50:00Z,Blue,High,resolved,true_positive,phishing_report
+A-1008,2026-11-13T14:40:00Z,2026-11-13T15:20:00Z,2026-11-13T18:00:00Z,Red,Medium,resolved,false_positive,email
+A-1009,2026-11-16T06:30:00Z,2026-11-16T06:45:00Z,2026-11-16T07:10:00Z,Blue,High,resolved,true_positive,malware
+A-1010,2026-11-17T12:00:00Z,2026-11-17T12:50:00Z,,Red,High,investigating,unknown,phishing_report
+A-1011,2026-11-19T08:00:00Z,2026-11-19T08:15:00Z,2026-11-19T09:45:00Z,Blue,Medium,resolved,false_positive,endpoint
+A-1012,2026-11-20T17:30:00Z,2026-11-20T17:40:00Z,2026-11-20T19:00:00Z,Red,Critical,resolved,true_positive,identity
+A-1013,2026-11-23T09:00:00Z,2026-11-23T09:08:00Z,2026-11-23T10:00:00Z,Blue,Medium,resolved,true_positive,phishing_report
+A-1014,2026-11-25T10:10:00Z,2026-11-25T11:00:00Z,2026-11-25T15:30:00Z,Red,Low,resolved,false_positive,email
+A-1015,2026-11-27T15:00:00Z,2026-11-27T15:12:00Z,2026-11-27T16:10:00Z,Blue,High,resolved,true_positive,malware
+A-1016,2026-11-30T08:30:00Z,2026-11-30T08:45:00Z,,Red,Critical,open,unknown,identity
